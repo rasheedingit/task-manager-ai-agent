@@ -42,7 +42,7 @@ while True:
         messages=[
             {"role": "system",
              "content": f"""
-                              You are a task manager agent.  
+                              You are the task manager agent.  
                               Decide whether the user wants to ADD , ADD_MULTI, LIST , CLEAR, or DELETE a task and provide an casual answer of what you have done 
                               The current task list is:
                               {todos}
